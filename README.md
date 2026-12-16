@@ -133,3 +133,4 @@ All product endpoints require authentication. Delete requires `Admin`.
 replace this with versioned EF Core migrations.
 
 Never commit production secrets, JWT keys, passwords, or API credentials.
+Done updated
